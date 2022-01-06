@@ -18,6 +18,10 @@ I originally joined GitHub to invite, even ask for help.  I thought that there w
 I developed it all myself and have looked at the data and found data that needs another set of eyes, that is, a peer review, as it is called in academic circles.  This GitHub account is changed to present the software with this project.   This project is largely software development.   I think this is fair.   It is divided into three repositories:  
 Arduino, C++ , Python, sqlite3  data capture for gravity and mass experiment
 
+***
+
+***
+
 The Arduino microcontroller is a small, inexpensive computer that makes it easy for any computer to interact with the outside world.  It accepts input from sensors, sends output to motors, solenoids, lights etc.   I write a little program in C++ and put it in the little computer (Arduino Uno) and the program accepts input creates output and sends out data.  I have little understanding of it, but it is not difficult to do cool thigs with it.
 The signals come in through a Hall detector.  There is a magnet on the pendulum.  At the end of its swing the magnet trips the Hall.  Two signals result in a time interval which it then sends  out and to a computer through the computer’s serial port.  
 In the computer the signal is caught by Python.  The data is from clocks, is precise and accurate.  The Python sorts the numbers by size, adds a UNIX time stamp and puts it in a table in a sqlite3 database.
